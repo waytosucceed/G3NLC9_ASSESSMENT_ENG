@@ -1,0 +1,471 @@
+{
+  "heading": "select a topic",
+  "topics": [
+    {
+      "heading": "Synonyms",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Fill in the blank with a synonym for \"Ran\":<br> The dog __________ quickly in the park.",
+    "options": [
+      { "text": "Sprinted" },
+      { "text": "Walked" },
+      { "text": "Stopped" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "What is another word for \"Thought\"?",
+    "options": [
+      { "text": "Believed" },
+      { "text": "Forgot" },
+      { "text": "Ran" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "What's another word for \"help\"?",
+    "options": [
+      { "text": "Hinder" },
+      { "text": "Assist" },
+      { "text": "Annoy" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Fill in the blank with its correct synonym:<br> The children ______ (liked) playing in the park.",
+    "options": [
+      { "text": "hated" },
+      { "text": "disliked" },
+      { "text": "enjoyed" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "Which word is a synonym for “grinned”?",
+    "options": [
+      { "text": "Yelled" },
+      { "text": "Smiled" },
+      { "text": "Jumped" }
+    ],
+    "answer": 1
+  }
+]    
+    },
+    {
+      "heading": "Antonyms",
+      "questions": [
+  {
+    "questionNo": 6,
+    "question": "What's the opposite of \"strict\"?",
+    "options": [
+      { "text": "Stern" },
+      { "text": "Rigid" },
+      { "text": "Relaxed" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Which word means the opposite of \"polite\"?",
+    "options": [
+      { "text": "Rude" },
+      { "text": "Courteous" },
+      { "text": "Respectful" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Select the best antonym for \"boring\":",
+    "options": [
+      { "text": "Dull" },
+      { "text": "Tedious" },
+      { "text": "Exciting" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "Choose the word that means the opposite of \"follow\":",
+    "options": [
+      { "text": "Chase" },
+      { "text": "Lead" },
+      { "text": "Pursue" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "What's the opposite of \"often\"?",
+    "options": [
+      { "text": "Rarely" },
+      { "text": "Sometimes" },
+      { "text": "Frequently" }
+    ],
+    "answer": 0
+  }
+]
+
+      
+    },
+    {
+      "heading": "Noun (Proper and Common)",
+      "questions": [
+  {
+    "questionNo": 11,
+    "question": "Which word is a proper noun?",
+    "options": [
+      { "text": "South Africa" },
+      { "text": "country" },
+      { "text": "ocean" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Identify the proper noun in the sentence:<br> \"My favourite holiday is Thanksgiving.\"",
+    "options": [
+      { "text": "holiday" },
+      { "text": "Thanksgiving" },
+      { "text": "favourite" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Which word is a common noun?",
+    "options": [
+      { "text": "Spider-Man" },
+      { "text": "book" },
+      { "text": "Hogwarts" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Which word is a common noun?",
+    "options": [
+      { "text": "Mount Everest" },
+      { "text": "Mount Kilimanjaro" },
+      { "text": "mountain" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Identify the common noun in the sentence: <br>\"The Great Barrier Reef is in Australia.\"",
+    "options": [
+      { "text": "Great Barrier Reef" },
+      { "text": "Australia" },
+      { "text": "reef" }
+    ],
+    "answer": 2
+  }
+]
+
+      
+    },
+    {
+      "heading": "Noun (Abstract and Concrete)",
+      "questions": [
+  {
+    "questionNo": 16,
+    "question": "Which word is an abstract noun?",
+    "options": [
+      { "text": "ice-cream" },
+      { "text": "honesty" },
+      { "text": "stone" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Which pair correctly matches a concrete noun with an abstract noun?",
+    "options": [
+      { "text": "ball / baseball bat" },
+      { "text": "cat / fish" },
+      { "text": "dog / loyalty" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Which word is a concrete noun?",
+    "options": [
+      { "text": "laughter" },
+      { "text": "guava" },
+      { "text": "courage" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Which word is an abstract noun?",
+    "options": [
+      { "text": "rock" },
+      { "text": "mountain" },
+      { "text": "loyalty" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "Identify the abstract noun in the sentence:<br> \"Her patience helped her solve the puzzle.\"",
+    "options": [
+      { "text": "patience" },
+      { "text": "her" },
+      { "text": "solve" }
+    ],
+    "answer": 0
+  }
+]
+
+      
+    },
+    {
+      "heading": "Noun (Collective, Countable and Uncountable)",
+      "questions": [
+  {
+    "questionNo": 21,
+    "question": "Which word is a countable noun?",
+    "options": [
+      { "text": "water" },
+      { "text": "table" },
+      { "text": "sand" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "Which word is a collective noun for musicians?",
+    "options": [
+      { "text": "Band" },
+      { "text": "Pack" },
+      { "text": "Cluster" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": "Which word is a collective noun for soldiers?",
+    "options": [
+      { "text": "Team" },
+      { "text": "Army" },
+      { "text": "Troops" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 24,
+    "question": "Which word is an uncountable noun?",
+    "options": [
+      { "text": "Sand" },
+      { "text": "Table" },
+      { "text": "Car" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 25,
+    "question": "Which word is a collective noun for ants?",
+    "options": [
+      { "text": "pride" },
+      { "text": "swarm" },
+      { "text": "colony" }
+    ],
+    "answer": 2
+  }
+]
+
+      
+    },
+    {
+      "heading": "Pronouns",
+      "questions": [
+  {
+    "questionNo": 26,
+    "question": "What is the correct pronoun? <br>Tom and Tyler are at work. ___ are very busy.",
+    "options": [
+      { "text": "She" },
+      { "text": "They" },
+      { "text": "We" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 27,
+    "question": "Fill in the blank with the correct pronoun.<br> Hello, Liam! ___ are my best friend.",
+    "options": [
+      { "text": "We" },
+      { "text": "I" },
+      { "text": "You" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 28,
+    "question": "Fill in the blank with the correct pronoun.<br> The doctor told John to sit down. ___ listened carefully.",
+    "options": [
+      { "text": "She" },
+      { "text": "He" },
+      { "text": "We" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 29,
+    "question": "What pronoun replaces \"my teacher\"? <br>My music teacher is very kind. ___ always helps me.",
+    "options": [
+      { "text": "She" },
+      { "text": "He" },
+      { "text": "He or She" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 30,
+    "question": "Choose the correct pronoun.<br> Austin and I are studying. ___ are having fun learning new things.",
+    "options": [
+      { "text": "We" },
+      { "text": "He" },
+      { "text": "I" }
+    ],
+    "answer": 0
+  }
+]      
+    },
+    {
+      "heading": "Homophones",
+      "questions": [
+  {
+    "questionNo": 31,
+    "question": "Which word correctly completes the sentence? <br>The diamond merchant will _____ the diamonds before selling them.",
+    "options": [
+      { "text": "Weigh" },
+      { "text": "Way" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 32,
+    "question": "Select the correct homophone:<br> We _____ cake for Austin’s 25th birthday.",
+    "options": [
+      { "text": "maid" },
+      { "text": "made" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 33,
+    "question": "Choose the correct homophone for the sentence.<br> The teacher ___ him for inappropriate behaviour at school.",
+    "options": [
+      { "text": "Fined" },
+      { "text": "Find" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 34,
+    "question": "Which word correctly completes the sentence?<br> What is the quickest _____ to solve this puzzle?",
+    "options": [
+      { "text": "Weigh" },
+      { "text": "Way" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 35,
+    "question": "Choose the correct homophone for the sentence.<br> He applied the _____ as soon as he saw the school sign board.",
+    "options": [
+      { "text": "Break" },
+      { "text": "Brake" }
+    ],
+    "answer": 1
+  }
+]
+     
+    },
+    {
+      "heading": "W and WH Words",
+      "questions": [
+  {
+    "questionNo": 36,
+    "question": "Hear the word and choose:",
+    "questionSound": "./assests/sounds/qasounds/bed.mp3",
+    "options": [
+      { "text": "Short vowel sound" },
+      { "text": "Long vowel sound" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 37,
+    "question": "Which of these words begins with a \"w\" sound?",
+    "options": [
+      {
+              "text": "Where",
+              "default": "Option1",
+              "sound": "./assests/sounds/qasounds/where.mp3"
+            },
+            {
+              "text": "Winter",
+              "default": "Option2",
+              "sound": "./assests/sounds/qasounds/winter.mp3"
+            },
+            {
+              "text": "Whale",
+              "default": "Option3",
+              "sound": "./assests/sounds/qasounds/whale.mp3"
+            }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 38,
+    "question": "Hear the word and choose the starting of the word.",
+    "questionSound": "./assests/sounds/qasounds/wonderful.mp3",
+    "options": [
+      { "text": "W" },
+      { "text": "Wh" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 39,
+    "question": "Which word has a long \"u\" sound?",
+    "options": [
+      {
+              "text": "Blue",
+              "sound": "./assests/sounds/qasounds/blue.mp3"
+            },
+            {
+              "text": "Cup",
+              "sound": "./assests/sounds/qasounds/cup.mp3"
+            },
+            {
+              "text": "Bug",
+              "sound": "./assests/sounds/qasounds/bug.mp3"
+            }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 40,
+    "question": "Hear the word and choose the starting of the word.",
+    "questionSound": "./assests/sounds/qasounds/windmill.mp3",
+    "options": [
+      { "text": "W" },
+      { "text": "Wh" }
+    ],
+    "answer": 0
+  }
+]
+      
+    }
+  ]
+}
